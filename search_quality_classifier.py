@@ -6,7 +6,7 @@ A machine learning pipeline to classify search result quality into:
   - BAD        : Irrelevant, low quality, does not answer the query
   - IRRELEVANT : Completely off-topic or spam
 
-Author  : [Your Name] | github.com/[your-username]
+Author  : Qowiyu Yusrizal | github.com/Exynos93
 Stack   : Python · Scikit-learn · NLTK · spaCy · Pandas · Matplotlib
 Dataset : MS MARCO-inspired synthetic dataset (see data/README.md)
 License : MIT
